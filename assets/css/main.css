@@ -70,7 +70,10 @@ section {
   margin: 200px 0;
 }
 
-.primaryHeader {
+
+@media ((min-width: 769px) and (max-width: 991px)) {
+  /*Desktop*/
+  .primaryHeader {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -121,7 +124,8 @@ section {
 }
 
 .container {
-  width: 1280px;
+  width: 100%;
+  max-width: 1280px;
   margin: 0 auto;
 }
 
@@ -135,7 +139,8 @@ section {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 1200px;
+  width: 100%;
+  max-width: 1200px;
   margin-left: auto;
   margin-right: auto;
 }
@@ -485,4 +490,5 @@ expSecondLine */
   -webkit-text-fill-color: transparent;
   font-size: 5.8rem;
   font-weight: var(--fontWeightBold);
+} 
 }
